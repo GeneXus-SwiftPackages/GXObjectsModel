@@ -10,7 +10,7 @@ let package = Package(
 			targets: ["GXObjectsModelWrapper"])
 	],
 	dependencies: [
-		.package(url: "https://github.com/GeneXus-SwiftPackages/GXFoundation.git", exact: "5.1.0-beta.24")
+		.package(url: "https://github.com/GeneXus-SwiftPackages/GXFoundation.git", exact: "5.1.0-beta.25")
 	],
 	targets: [
 		.target(name: "GXObjectsModelWrapper",
@@ -21,8 +21,8 @@ let package = Package(
 				path: "Sources"),
 		.binaryTarget(
 			name: "GXObjectsModel",
-			url: "https://pkgs.genexus.dev/iOS/beta/GXObjectsModel-5.1.0-beta.24.xcframework.zip",
-			checksum: "06d0a58e8dc5b66bb6400b3fe973813e3a9c206ee9db5cfb61d4370dac1d4006"
+			url: "https://pkgs.genexus.dev/iOS/beta/GXObjectsModel-5.1.0-beta.25.xcframework.zip",
+			checksum: "1537b5f1b6972300f79c41351c09733366b2739944500b9e616613198542d4a0"
 		)
 	]
 )
